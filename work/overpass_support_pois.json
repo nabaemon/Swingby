@@ -1,0 +1,1525 @@
+﻿{
+    "version":  0.6,
+    "generator":  "Overpass API 0.7.62.11 87bfad18",
+    "osm3s":  {
+                  "timestamp_osm_base":  "2026-06-11T10:16:02Z",
+                  "copyright":  "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+              },
+    "elements":  [
+                     {
+                         "type":  "node",
+                         "id":  3653561325,
+                         "lat":  37.4944774,
+                         "lon":  141.0014985,
+                         "tags":  {
+                                      "branch":  "æµªæ±çºå½¹å ´ååº",
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "check_date":  "2025-09-07",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "name:ko":  "ë¡ì",
+                                      "opening_hours":  "07:00-20:00",
+                                      "shop":  "convenience",
+                                      "source":  "survey"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  3699353962,
+                         "lat":  37.6433119,
+                         "lon":  140.9593573,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "ã¨ãã«ã®ã¼çæ´»å¸å ´"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  3751590401,
+                         "lat":  37.2804294,
+                         "lon":  141.0006877,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "shell"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  4334855079,
+                         "lat":  37.5632798,
+                         "lon":  141.0025427,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ã¨ããªã¹",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "brand:wikipedia":  "en:JXTG Nippon Oil \u0026 Energy",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  4334855095,
+                         "lat":  37.5421567,
+                         "lon":  141.0080270,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "JASS"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  4828035811,
+                         "lat":  37.4526559,
+                         "lon":  141.0097553,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "åºå\u0085"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  4839531240,
+                         "lat":  37.4932493,
+                         "lon":  140.9942269,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "apollo station",
+                                      "official_name":  "æ¸¡è¾ºååº æµªæ±SS",
+                                      "opening_hours":  "Mo-Sa 08:00-17:30"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  4893298722,
+                         "lat":  37.4914020,
+                         "lon":  140.9949010,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "loc_name":  "å¶å±",
+                                      "name":  "COSMO",
+                                      "name:en":  "COSMO",
+                                      "name:ja":  "COSMO",
+                                      "opening_hours":  "Mo-Su 08:00-17:00"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  5047397371,
+                         "lat":  37.4972040,
+                         "lon":  140.9714460,
+                         "tags":  {
+                                      "branch":  "æµªæ±ä¸å ååº",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:ko":  "ë¡ì",
+                                      "opening_hours":  "6:00-20:00",
+                                      "shop":  "convenience",
+                                      "source":  "survey"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  5179198966,
+                         "lat":  37.3389932,
+                         "lon":  141.0154562,
+                         "tags":  {
+                                      "addr:city":  "å¯å²¡çº",
+                                      "addr:county":  "åèé¡",
+                                      "addr:housenumber":  "416",
+                                      "addr:neighbourhood":  "å­ä¸­å¤®",
+                                      "addr:postcode":  "979-1111",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:quarter":  "å°æµ",
+                                      "branch":  "æ°å¯å²¡åº",
+                                      "brand":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:en":  "York Benimaru",
+                                      "brand:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:wikidata":  "Q11346199",
+                                      "brand:wikipedia":  "ja:ã¨ã¼ã¯ãããã«",
+                                      "name":  "ã¨ã¼ã¯ãããã«",
+                                      "name:en":  "York Benimaru",
+                                      "name:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "opening_hours":  "11:00-19:00",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  5760945854,
+                         "lat":  37.3354285,
+                         "lon":  141.0222411,
+                         "tags":  {
+                                      "name":  "å¯å²¡çºè¦³å\u0085åä¼",
+                                      "name:en":  "Sakura Station KINONE",
+                                      "opening_hours":  "Mo-Fr 09:00-17:50; Sa 09:00-17:00",
+                                      "phone":  "+81 240 22 3035",
+                                      "shop":  "convenience",
+                                      "website":  "https://tomioka-tourism.com/"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  5761121888,
+                         "lat":  37.2826133,
+                         "lon":  140.9916477,
+                         "tags":  {
+                                      "brand":  "ã­ã¼ã½ã³",
+                                      "brand:en":  "LAWSON",
+                                      "brand:wikidata":  "Q1557223",
+                                      "level":  "0",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ko":  "ë¡ì",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  5837953233,
+                         "lat":  37.3292442,
+                         "lon":  140.8216593,
+                         "tags":  {
+                                      "branch":  "ãããã¡å±åº",
+                                      "brand":  "FamilyMart",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q11247682",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "note":  "ã·ã§ããã³ã°ã»ã³ã¿ã¼YO-TASHI",
+                                      "opening_hours":  "24/7",
+                                      "phone":  "+81-240-39-0668",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  6302913606,
+                         "lat":  37.5646812,
+                         "lon":  140.9859551,
+                         "tags":  {
+                                      "name":  "å°é«ã¹ãã¢",
+                                      "opening_hours":  "Mo-Su 09:00-19:00",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  7144746538,
+                         "lat":  37.6375653,
+                         "lon":  140.9713022,
+                         "tags":  {
+                                      "alt_name":  "ãã¥ã¼ãã¤ãº",
+                                      "brand":  "NewDays",
+                                      "brand:wikidata":  "Q11234763",
+                                      "brand:wikipedia":  "ja:NewDays",
+                                      "name":  "NewDays",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  7298332695,
+                         "lat":  37.3828446,
+                         "lon":  140.9612125,
+                         "tags":  {
+                                      "name":  "ã¤ãã¶ã­ã·ã§ãã",
+                                      "opening_hours":  "Mo-Sa 07:00-20:00; Su, PH 07:00-15:00",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  7342271969,
+                         "lat":  37.4550335,
+                         "lon":  141.0097648,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ã³ã¹ã¢",
+                                      "brand:en":  "Cosmo",
+                                      "brand:ja":  "ã³ã¹ã¢",
+                                      "brand:wikidata":  "Q2498318",
+                                      "name":  "COSMO",
+                                      "name:en":  "Cosmo",
+                                      "name:ja":  "ã³ã¹ã¢",
+                                      "official_name":  "ã³ã¹ã¢ç³æ²¹"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  7878661543,
+                         "lat":  37.5658225,
+                         "lon":  140.9908016,
+                         "tags":  {
+                                      "brand":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:en":  "7-Eleven",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "brand:wikipedia":  "en:7-Eleven",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³ åç¸é¦¬å°é«åº",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  7878661544,
+                         "lat":  37.5661647,
+                         "lon":  140.9877084,
+                         "tags":  {
+                                      "brand":  "ã­ã¼ã½ã³",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "brand:wikipedia":  "ja:ã­ã¼ã½ã³",
+                                      "name":  "ã­ã¼ã½ã³ åç¸é¦¬å°é«åº",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  11917644999,
+                         "lat":  37.6412127,
+                         "lon":  140.9725156,
+                         "tags":  {
+                                      "name":  "ãµã¤ã¤",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  12799700189,
+                         "lat":  37.4104588,
+                         "lon":  140.9827155,
+                         "tags":  {
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  13124180378,
+                         "lat":  37.4956560,
+                         "lon":  140.9807857,
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "carenex"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  13124520761,
+                         "lat":  37.4960235,
+                         "lon":  140.9933694,
+                         "tags":  {
+                                      "addr:block_number":  "40",
+                                      "addr:city":  "æµªæ±çº",
+                                      "addr:county":  "åèé¡",
+                                      "addr:housenumber":  "1",
+                                      "addr:neighbourhood":  "æ°çº",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:quarter":  "æ¨©ç¾å ",
+                                      "branch":  "æµªæ±æ¨©ç¾å åº",
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "mobile":  "+81 240-23-5508",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "node",
+                         "id":  13308083003,
+                         "lat":  37.4572199,
+                         "lon":  141.0275019,
+                         "tags":  {
+                                      "brand":  "FamilyMart",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q11247682",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  45117697,
+                         "center":  {
+                                        "lat":  37.4979899,
+                                        "lon":  140.9628511
+                                    },
+                         "tags":  {
+                                      "building":  "retail",
+                                      "name":  "ãã¡ããªï¼ãã¼ãæµªæ±å åååº",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  104350750,
+                         "center":  {
+                                        "lat":  37.6371798,
+                                        "lon":  140.9432038
+                                    },
+                         "tags":  {
+                                      "branch":  "åç¸é¦¬åº",
+                                      "brand":  "AEON SUPERCENTER",
+                                      "brand:en":  "AEON SUPERCENTER",
+                                      "brand:ja":  "ã¤ãªã³ã¹ã¼ãã¼ã»ã³ã¿ã¼",
+                                      "brand:wikidata":  "Q11285970",
+                                      "building":  "retail",
+                                      "name":  "ã¤ãªã³ã¹ã¼ãã¼ã»ã³ã¿ã¼",
+                                      "name:en":  "Aeon Supercenter",
+                                      "name:ja":  "ã¤ãªã³ã¹ã¼ãã¼ã»ã³ã¿ã¼",
+                                      "operator":  "ã¤ãªã³æ±å",
+                                      "shop":  "supermarket",
+                                      "source":  "GSImaps/std",
+                                      "website":  "https://aeontohoku.co.jp/stores/suc_minamisoma",
+                                      "wikidata":  "Q11408289",
+                                      "wikipedia":  "ja:åç¸é¦¬ã¸ã£ã¹ã¢ã¼ã«"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  104622740,
+                         "center":  {
+                                        "lat":  37.6292189,
+                                        "lon":  140.9556970
+                                    },
+                         "tags":  {
+                                      "addr:city":  "åç¸é¦¬å¸",
+                                      "addr:neighbourhood":  "åçºåä¸ç®7-1",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:suburb":  "åçºåº",
+                                      "brand":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:en":  "York Benimaru",
+                                      "brand:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:wikidata":  "Q11346199",
+                                      "building":  "retail",
+                                      "name":  "ã¨ã¼ã¯ãããã«",
+                                      "name:en":  "York Benimaru",
+                                      "name:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "shop":  "supermarket",
+                                      "source":  "Bing, 2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  105819295,
+                         "center":  {
+                                        "lat":  37.6463966,
+                                        "lon":  140.9544844
+                                    },
+                         "tags":  {
+                                      "building":  "retail",
+                                      "name":  "ãã¬ã¹ã³ã­ã¯ãåçºåº",
+                                      "shop":  "supermarket",
+                                      "source":  "Bing, 2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  106103175,
+                         "center":  {
+                                        "lat":  37.6279149,
+                                        "lon":  140.9892368
+                                    },
+                         "tags":  {
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "brand:wikipedia":  "ja:ã­ã¼ã½ã³",
+                                      "building":  "retail",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "name:ko":  "ë¡ì",
+                                      "shop":  "convenience",
+                                      "source":  "Bing,2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  106103204,
+                         "center":  {
+                                        "lat":  37.6271044,
+                                        "lon":  140.9868735
+                                    },
+                         "tags":  {
+                                      "branch":  "æ±åçºåº",
+                                      "building":  "retail",
+                                      "name":  "ãã¬ã¹ã³ã­ã¯ã",
+                                      "shop":  "supermarket",
+                                      "source":  "Bing,2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  106103207,
+                         "center":  {
+                                        "lat":  37.6280529,
+                                        "lon":  140.9901314
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "JA",
+                                      "brand:en":  "JA",
+                                      "brand:ja":  "ã¸ã§ã¤ã¨ã¼",
+                                      "brand:wikidata":  "Q11225213",
+                                      "building":  "yes",
+                                      "name":  "JA-SS",
+                                      "name:en":  "JA-SS",
+                                      "name:ja":  "ã¸ã§ã¤ã¨ã¤-ã¨ã¹ã¨ã¹",
+                                      "source":  "Bing,2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  106103210,
+                         "center":  {
+                                        "lat":  37.6261691,
+                                        "lon":  140.9888749
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ã³ã¹ã¢",
+                                      "brand:en":  "Cosmo",
+                                      "brand:ja":  "ã³ã¹ã¢",
+                                      "brand:wikidata":  "Q2498318",
+                                      "name":  "ã³ã¹ã¢ç³æ²¹",
+                                      "name:en":  "Cosmo",
+                                      "name:ja":  "ã³ã¹ã¢",
+                                      "official_name":  "ã³ã¹ã¢ç³æ²¹",
+                                      "self_service":  "yes",
+                                      "source":  "Bing,2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  155096573,
+                         "center":  {
+                                        "lat":  37.3708127,
+                                        "lon":  140.9603588
+                                    },
+                         "tags":  {
+                                      "branch":  "å¯å²¡ä¸æå²¡åº",
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "brand:wikipedia":  "ja:ã­ã¼ã½ã³",
+                                      "building":  "retail",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "opening_hours":  "06:00-20:00",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  155367235,
+                         "center":  {
+                                        "lat":  37.6038519,
+                                        "lon":  141.0065906
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "retail",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "Bing, 2011-3"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  159261646,
+                         "center":  {
+                                        "lat":  37.5660829,
+                                        "lon":  140.9920138
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "building":  "yes",
+                                      "name":  "çååäº",
+                                      "source":  "Bing, 2011-03"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  187008908,
+                         "center":  {
+                                        "lat":  37.4027232,
+                                        "lon":  140.9804859
+                                    },
+                         "tags":  {
+                                      "addr:county":  "åèé¡",
+                                      "addr:housenumber":  "ä¸éä¸å­å44-1",
+                                      "addr:postcode":  "979-1308",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:quarter":  "å¤§ççºå¤§å­",
+                                      "branch":  "å¤§çåº",
+                                      "brand":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:en":  "York Benimaru",
+                                      "brand:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:wikidata":  "Q11346199",
+                                      "building":  "retail",
+                                      "name":  "ã¨ã¼ã¯ãããã«",
+                                      "name:en":  "York Benimaru",
+                                      "name:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "shop":  "supermarket",
+                                      "source":  "Bing, 2011-4"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  279475336,
+                         "center":  {
+                                        "lat":  37.6382753,
+                                        "lon":  140.9688721
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365809449,
+                         "center":  {
+                                        "lat":  37.6425543,
+                                        "lon":  140.9353000
+                                    },
+                         "tags":  {
+                                      "brand":  "MINISTOP",
+                                      "brand:en":  "MINISTOP",
+                                      "brand:ja":  "ããã¹ããã",
+                                      "brand:wikidata":  "Q1038929",
+                                      "building":  "yes",
+                                      "name":  "ããã¹ããã",
+                                      "name:en":  "Ministop",
+                                      "name:ja":  "ããã¹ããã",
+                                      "name:ko":  "ë¯¸ëì¤í±",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365809451,
+                         "center":  {
+                                        "lat":  37.6343255,
+                                        "lon":  140.9355778
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365812415,
+                         "center":  {
+                                        "lat":  37.6194324,
+                                        "lon":  140.9557640
+                                    },
+                         "tags":  {
+                                      "brand":  "Daily YAMAZAKI",
+                                      "brand:en":  "Daily YAMAZAKI",
+                                      "brand:ja":  "ãã¤ãªã¼ã¤ãã¶ã­",
+                                      "brand:wikidata":  "Q5209392",
+                                      "building":  "yes",
+                                      "name":  "ãã¤ãªã¼ã¤ãã¶ã­",
+                                      "name:en":  "Daily Yamazaki",
+                                      "name:ja":  "ãã¤ãªã¼ã¤ãã¶ã­",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365812417,
+                         "center":  {
+                                        "lat":  37.6271538,
+                                        "lon":  140.9577118
+                                    },
+                         "tags":  {
+                                      "brand":  "FamilyMart",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q1191685",
+                                      "building":  "yes",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365812418,
+                         "center":  {
+                                        "lat":  37.6297505,
+                                        "lon":  140.9571508
+                                    },
+                         "tags":  {
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "building":  "yes",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "name:ko":  "ë¡ì",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365817356,
+                         "center":  {
+                                        "lat":  37.6231295,
+                                        "lon":  140.9764268
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365821364,
+                         "center":  {
+                                        "lat":  37.6213977,
+                                        "lon":  140.9506193
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365821367,
+                         "center":  {
+                                        "lat":  37.6244364,
+                                        "lon":  140.9448304
+                                    },
+                         "tags":  {
+                                      "brand":  "MINISTOP",
+                                      "brand:en":  "MINISTOP",
+                                      "brand:ja":  "ããã¹ããã",
+                                      "brand:wikidata":  "Q1038929",
+                                      "building":  "yes",
+                                      "name":  "ããã¹ããã",
+                                      "name:en":  "Ministop",
+                                      "name:ja":  "ããã¹ããã",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365866437,
+                         "center":  {
+                                        "lat":  37.6387519,
+                                        "lon":  140.9581959
+                                    },
+                         "tags":  {
+                                      "brand":  "MINISTOP",
+                                      "brand:en":  "MINISTOP",
+                                      "brand:ja":  "ããã¹ããã",
+                                      "brand:wikidata":  "Q1038929",
+                                      "building":  "yes",
+                                      "name":  "ããã¹ããã",
+                                      "name:en":  "Ministop",
+                                      "name:ja":  "ããã¹ããã",
+                                      "name:ko":  "ë¯¸ëì¤í±",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  365946952,
+                         "center":  {
+                                        "lat":  37.6200310,
+                                        "lon":  140.9564836
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "åºå\u0085",
+                                      "brand:en":  "Idemitsu",
+                                      "brand:ja":  "åºå\u0085",
+                                      "brand:wikidata":  "Q2216770",
+                                      "building":  "yes",
+                                      "name":  "åºå\u0085",
+                                      "name:en":  "Idemitsu",
+                                      "name:ja":  "åºå\u0085",
+                                      "self_service":  "no"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  516973887,
+                         "center":  {
+                                        "lat":  37.3015826,
+                                        "lon":  140.9945781
+                                    },
+                         "tags":  {
+                                      "branch":  "æ¥¢èçºä¸ç¹å²¡åº",
+                                      "brand":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q1191685",
+                                      "building":  "yes",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "opening_hours":  "24/7",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  608266439,
+                         "center":  {
+                                        "lat":  37.2783898,
+                                        "lon":  140.9963719
+                                    },
+                         "tags":  {
+                                      "brand":  "ãã¤ãã§ã¼ã³",
+                                      "building":  "retail",
+                                      "name":  "ãã¤ãã§ã¼ã³ ãã¢ã",
+                                      "opening_hours":  "09:00-19:00; We off",
+                                      "operator":  "æ ªå¼ä¼ç¤¾ãã¤ã·ã¼ã¸ã¼",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  651654203,
+                         "center":  {
+                                        "lat":  37.2623599,
+                                        "lon":  140.9975071
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "æ­åã·ã§ã«"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  651654207,
+                         "center":  {
+                                        "lat":  37.2679808,
+                                        "lon":  140.9944939
+                                    },
+                         "tags":  {
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  651654211,
+                         "center":  {
+                                        "lat":  37.3211653,
+                                        "lon":  141.0067978
+                                    },
+                         "tags":  {
+                                      "brand":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:en":  "7-Eleven",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  651654212,
+                         "center":  {
+                                        "lat":  37.3213243,
+                                        "lon":  141.0079098
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  651654218,
+                         "center":  {
+                                        "lat":  37.3617877,
+                                        "lon":  140.9931558
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "brand:wikipedia":  "en:JXTG Nippon Oil \u0026 Energy",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹",
+                                      "opening_hours":  "Mo-Fr 07:00-19:00; Sa 07:00-17:00; Sa, PH off",
+                                      "operator":  "ã³ã ã­",
+                                      "self_service":  "no"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  687311736,
+                         "center":  {
+                                        "lat":  37.3358597,
+                                        "lon":  141.0144619
+                                    },
+                         "tags":  {
+                                      "brand":  "ã­ã¼ã½ã³",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "brand:wikipedia":  "ja:ã­ã¼ã½ã³",
+                                      "building":  "yes",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "opening_hours":  "Mo-Su 05:00-21:00",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  687311740,
+                         "center":  {
+                                        "lat":  37.3374445,
+                                        "lon":  141.0145858
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "åºå\u0085",
+                                      "brand:en":  "Idemitsu",
+                                      "brand:ja":  "åºå\u0085",
+                                      "brand:wikidata":  "Q2216770",
+                                      "brand:wikipedia":  "en:Idemitsu Kosan",
+                                      "landuse":  "retail",
+                                      "name":  "åºå\u0085",
+                                      "name:en":  "Idemitsu Kosan",
+                                      "name:ja":  "åºå\u0085"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  829053615,
+                         "center":  {
+                                        "lat":  37.6351138,
+                                        "lon":  140.9703783
+                                    },
+                         "tags":  {
+                                      "brand":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:en":  "York Benimaru",
+                                      "brand:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "brand:wikidata":  "Q11346199",
+                                      "building":  "yes",
+                                      "name":  "ã¨ã¼ã¯ãããã«",
+                                      "name:en":  "York Benimaru",
+                                      "name:ja":  "ã¨ã¼ã¯ãããã«",
+                                      "shop":  "supermarket",
+                                      "source":  "Bing;GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  844557579,
+                         "center":  {
+                                        "lat":  37.6419087,
+                                        "lon":  140.9563917
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "opening_hours":  "24/7",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  844557582,
+                         "center":  {
+                                        "lat":  37.6403030,
+                                        "lon":  140.9457435
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "building":  "yes",
+                                      "name":  "åç¸é¦¬ã¸ã£ã¹ã¢ã¼ã« ã»ã«ãçµ¦æ²¹æ",
+                                      "self_service":  "yes"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  844557583,
+                         "center":  {
+                                        "lat":  37.6361823,
+                                        "lon":  140.9719119
+                                    },
+                         "tags":  {
+                                      "brand":  "FamilyMart",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q1191685",
+                                      "building":  "yes",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "opening_hours":  "24/7",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  930134693,
+                         "center":  {
+                                        "lat":  37.3292463,
+                                        "lon":  140.8216577
+                                    },
+                         "tags":  {
+                                      "brand":  "FamilyMart",
+                                      "brand:wikidata":  "Q1191685",
+                                      "brand:wikipedia":  "en:FamilyMart",
+                                      "building":  "yes",
+                                      "name":  "FamilyMart",
+                                      "shop":  "convenience"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1127372186,
+                         "center":  {
+                                        "lat":  37.6383060,
+                                        "lon":  140.9834398
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹",
+                                      "self_service":  "yes"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1144646768,
+                         "center":  {
+                                        "lat":  37.4851373,
+                                        "lon":  141.0056851
+                                    },
+                         "tags":  {
+                                      "branch":  "æµªæ±çºé«ç¬åº",
+                                      "brand":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q1191685",
+                                      "brand:wikipedia":  "ja:ãã¡ããªã¼ãã¼ã",
+                                      "building":  "retail",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:ja_rm":  "FamirÄ« Mato",
+                                      "operator":  "ãã¡ããªã¼ãã¼ã",
+                                      "shop":  "convenience",
+                                      "source":  "Mapbox;Maxar"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1281446377,
+                         "center":  {
+                                        "lat":  37.6380449,
+                                        "lon":  140.9654223
+                                    },
+                         "tags":  {
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "building":  "yes",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1281865421,
+                         "center":  {
+                                        "lat":  37.6276657,
+                                        "lon":  140.9401873
+                                    },
+                         "tags":  {
+                                      "building":  "yes",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1281895716,
+                         "center":  {
+                                        "lat":  37.6389224,
+                                        "lon":  140.9651157
+                                    },
+                         "tags":  {
+                                      "building":  "yes",
+                                      "name":  "ããã¾ã¡ãã«ã·ã§",
+                                      "shop":  "supermarket",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1281898621,
+                         "center":  {
+                                        "lat":  37.6377586,
+                                        "lon":  140.9502227
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "Bing, 2011-03;GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1283604870,
+                         "center":  {
+                                        "lat":  37.6398631,
+                                        "lon":  140.9585219
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1283919027,
+                         "center":  {
+                                        "lat":  37.6325640,
+                                        "lon":  140.9758991
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1284616041,
+                         "center":  {
+                                        "lat":  37.6405814,
+                                        "lon":  140.9744381
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1284649531,
+                         "center":  {
+                                        "lat":  37.6355882,
+                                        "lon":  140.9763770
+                                    },
+                         "tags":  {
+                                      "brand":  "LAWSON",
+                                      "brand:en":  "LAWSON",
+                                      "brand:ja":  "ã­ã¼ã½ã³",
+                                      "brand:wikidata":  "Q1557223",
+                                      "building":  "yes",
+                                      "name":  "ã­ã¼ã½ã³",
+                                      "name:en":  "Lawson",
+                                      "name:ja":  "ã­ã¼ã½ã³",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1284847086,
+                         "center":  {
+                                        "lat":  37.6389284,
+                                        "lon":  140.9783640
+                                    },
+                         "tags":  {
+                                      "brand":  "MINISTOP",
+                                      "brand:en":  "MINISTOP",
+                                      "brand:ja":  "ããã¹ããã",
+                                      "brand:wikidata":  "Q1038929",
+                                      "building":  "yes",
+                                      "name":  "ããã¹ããã",
+                                      "name:en":  "Ministop",
+                                      "name:ja":  "ããã¹ããã",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1284863961,
+                         "center":  {
+                                        "lat":  37.6315002,
+                                        "lon":  140.9863810
+                                    },
+                         "tags":  {
+                                      "brand":  "7-ELEVEN",
+                                      "brand:en":  "7-ELEVEN",
+                                      "brand:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "brand:wikidata":  "Q259340",
+                                      "building":  "yes",
+                                      "name":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "name:en":  "7-Eleven",
+                                      "name:ja":  "ã»ãã³-ã¤ã¬ãã³",
+                                      "official_name:en":  "Seven-Eleven",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1285216292,
+                         "center":  {
+                                        "lat":  37.6322479,
+                                        "lon":  140.9807732
+                                    },
+                         "tags":  {
+                                      "brand":  "FamilyMart",
+                                      "brand:en":  "FamilyMart",
+                                      "brand:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "brand:wikidata":  "Q1191685",
+                                      "building":  "yes",
+                                      "name":  "ãã¡ããªã¼ãã¼ã",
+                                      "name:en":  "FamilyMart",
+                                      "name:ja":  "ãã¡ããªã¼ãã¼ã",
+                                      "shop":  "convenience",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1289094884,
+                         "center":  {
+                                        "lat":  37.6378169,
+                                        "lon":  140.9518849
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "building":  "yes",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1290829150,
+                         "center":  {
+                                        "lat":  37.6342245,
+                                        "lon":  140.9580713
+                                    },
+                         "tags":  {
+                                      "building":  "yes",
+                                      "name":  "é£åã®ãµã¤ãã¦",
+                                      "shop":  "supermarket",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1292601379,
+                         "center":  {
+                                        "lat":  37.6305609,
+                                        "lon":  140.9579434
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "building":  "yes",
+                                      "source":  "GSImaps/std"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1292601390,
+                         "center":  {
+                                        "lat":  37.6305442,
+                                        "lon":  140.9579241
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "é«æ©æ²»éååº"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1296318246,
+                         "center":  {
+                                        "lat":  37.6315893,
+                                        "lon":  140.9638090
+                                    },
+                         "tags":  {
+                                      "building":  "yes",
+                                      "name":  "å°éç°ååº",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1298247276,
+                         "center":  {
+                                        "lat":  37.6271149,
+                                        "lon":  140.9477117
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "brand":  "ENEOS",
+                                      "brand:en":  "ENEOS",
+                                      "brand:ja":  "ã¨ããªã¹",
+                                      "brand:wikidata":  "Q1640290",
+                                      "name":  "ENEOS",
+                                      "name:en":  "ENEOS",
+                                      "name:ja":  "ã¨ããªã¹"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1298532414,
+                         "center":  {
+                                        "lat":  37.6271023,
+                                        "lon":  140.9482624
+                                    },
+                         "tags":  {
+                                      "building":  "yes",
+                                      "disused":  "yes",
+                                      "name":  "ã¿ãããå½è¦çºåºè·¡å°",
+                                      "shop":  "supermarket"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1300550663,
+                         "center":  {
+                                        "lat":  37.6185268,
+                                        "lon":  140.9555897
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "name":  "åçºãªã¼ãã¬ã¹çµ¦æ²¹æ"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1419948723,
+                         "center":  {
+                                        "lat":  37.4533546,
+                                        "lon":  141.0065979
+                                    },
+                         "tags":  {
+                                      "addr:block_number":  "36",
+                                      "addr:city":  "åèçº",
+                                      "addr:county":  "åèé¡",
+                                      "addr:housenumber":  "1",
+                                      "addr:neighbourhood":  "å­çºè¥¿",
+                                      "addr:postcode":  "979-1471",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:quarter":  "å¤§å­é·å¡",
+                                      "air_conditioning":  "yes",
+                                      "branch":  "åèåº",
+                                      "brand":  "ã¤ãªã³",
+                                      "brand:en":  "AEON",
+                                      "brand:ja":  "ã¤ãªã³",
+                                      "brand:wikidata":  "Q11285951",
+                                      "building":  "retail",
+                                      "building:levels":  "1",
+                                      "name":  "ã¤ãªã³",
+                                      "name:en":  "AEON",
+                                      "name:ja":  "ã¤ãªã³",
+                                      "opening_hours":  "Mo-Su 08:00-19:00",
+                                      "phone":  "+81-240-23-5222",
+                                      "shop":  "supermarket",
+                                      "smoking":  "no",
+                                      "start_date":  "2025-08-01",
+                                      "website":  "https://aeontohoku.co.jp/stores/futaba",
+                                      "wheelchair":  "yes"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1423041979,
+                         "center":  {
+                                        "lat":  37.4934279,
+                                        "lon":  141.0014249
+                                    },
+                         "tags":  {
+                                      "addr:block_number":  "60",
+                                      "addr:city":  "æµªæ±çº",
+                                      "addr:county":  "åèé¡",
+                                      "addr:housenumber":  "1",
+                                      "addr:neighbourhood":  "å¤§æ·»",
+                                      "addr:postcode":  "979-1513",
+                                      "addr:province":  "ç¦å³¶ç",
+                                      "addr:quarter":  "å¹¾ä¸æ©",
+                                      "branch":  "æµªæ±åº",
+                                      "brand":  "ã¤ãªã³",
+                                      "brand:en":  "AEON",
+                                      "brand:ja":  "ã¤ãªã³",
+                                      "brand:wikidata":  "Q11285951",
+                                      "landuse":  "retail",
+                                      "name":  "ã¤ãªã³",
+                                      "name:en":  "AEON",
+                                      "name:ja":  "ã¤ãªã³",
+                                      "opening_hours":  "Mo-Sa 06:00-20:00; Su, PH 09:00-20:00",
+                                      "operator":  "ã¤ãªã³ãªãã¼ã«æ ªå¼ä¼ç¤¾",
+                                      "phone":  "+81 240 23 6885",
+                                      "shop":  "supermarket",
+                                      "website":  "https://www.aeon.com/store/ã¤ãªã³/ã¤ãªã³æµªæ±åº/",
+                                      "wikidata":  "Q136205134"
+                                  }
+                     },
+                     {
+                         "type":  "way",
+                         "id":  1423041980,
+                         "center":  {
+                                        "lat":  37.4949695,
+                                        "lon":  141.0014602
+                                    },
+                         "tags":  {
+                                      "amenity":  "fuel",
+                                      "landuse":  "retail",
+                                      "name":  "ENEOS"
+                                  }
+                     }
+                 ]
+}

@@ -1,0 +1,22 @@
+# Local runtime/cache output
+work/__pycache__/
+work/chrome-headless-profile*/
+work/github-pages/
+work/*.log
+*.pyc
+
+# Verification screenshots and design previews generated during iteration.
+# Keep only source assets required to rebuild the maintained HTML outputs.
+work/*.png
+!work/ground_service_overview_map.png
+!work/phase_map_move_*.png
+!work/swingby_icon_white_transparent.png
+!work/swingby_icon_white_transparent_no_line.png
+!work/osm_tiles/**/*.png
+
+# Verification reports are reproducible.
+work/site_bundle_*verify_report.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

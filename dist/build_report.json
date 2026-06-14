@@ -1,0 +1,73 @@
+{
+  "output": "dist/site.html",
+  "size_bytes": 12389484,
+  "size_mb": 11.816,
+  "routes": {
+    "main": "dist/site.html#/main",
+    "strategy": "dist/site.html#/strategy",
+    "move-m01": "dist/site.html#/move-m01",
+    "move-00": "dist/site.html#/move-00",
+    "move-01": "dist/site.html#/move-01",
+    "move-02": "dist/site.html#/move-02",
+    "move-03": "dist/site.html#/move-03"
+  },
+  "source_pages": [
+    "outputs/tour_de_fukushima_2026_swingby_schedule_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_strategy_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_move_m01_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_move_00_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_move_01_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_move_02_navy_lime_ops.html",
+    "outputs/tour_de_fukushima_2026_ground_service_move_03_navy_lime_ops.html"
+  ],
+  "embedded_3d_source": "outputs/tour_de_fukushima_2026_3d_course_intro.html",
+  "embedded_asset_tag_count": 28,
+  "embedded_asset_tag_kinds": [
+    "img[src]",
+    "link[href]"
+  ],
+  "unembedded_assets": [],
+  "replaced_iframes": [
+    {
+      "route": "main",
+      "type": "3d",
+      "src": "tour_de_fukushima_2026_3d_course_intro.html?embed=main&view=pilot"
+    },
+    {
+      "route": "strategy",
+      "type": "3d",
+      "src": "tour_de_fukushima_2026_3d_course_intro.html"
+    }
+  ],
+  "removed_google_map_iframe_details": 5,
+  "external_dependencies": [],
+  "external_links": [
+    "https://discord.gg/rUUjp5B3",
+    "https://fukushima-cycle-series.jp/event5cp/1654/",
+    "https://fukushima-cycle-series.jp/event5cp/395/",
+    "https://fukushima-cycle-series.jp/event5cp/397/",
+    "https://fukushima-cycle-series.jp/wp-content/uploads/2025/05/StartList_140km-Men-19-34.pdf",
+    "https://ridewithgps.com/routes/53852010",
+    "https://timetables.jreast.co.jp/2606/timetable/tt0204/0204071.html",
+    "https://ucigranfondoworldseries.com/en/",
+    "https://ucigranfondoworldseries.com/en/fukushima/",
+    "https://www.google.com/maps/dir/?api=1&origin=%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9%E5%B0%8F%E9%AB%98&destination=%E5%A4%A9%E7%A5%9E%E5%B2%AC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8F%8C%E8%91%89%E9%83%A1%E6%A5%A2%E8%91%89%E7%94%BA&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82%E9%A6%AC%E4%BA%8B%E5%85%AC%E8%8B%91%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82&destination=%E5%A4%A9%E7%A5%9E%E5%B2%AC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8F%8C%E8%91%89%E9%83%A1%E6%A5%A2%E8%91%89%E7%94%BA&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=%E5%8E%9F%E3%83%8E%E7%94%BA%E9%A7%85%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82&destination=%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9%E5%B0%8F%E9%AB%98&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A9%E7%A5%9E%E5%B2%AC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8F%8C%E8%91%89%E9%83%A1%E6%A5%A2%E8%91%89%E7%94%BA&destination=%E5%AF%8C%E5%B2%A1%E7%B7%8F%E5%90%88%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8F%8C%E8%91%89%E9%83%A1%E5%AF%8C%E5%B2%A1%E7%94%BA&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=%E5%AF%8C%E5%B2%A1%E7%B7%8F%E5%90%88%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8F%8C%E8%91%89%E9%83%A1%E5%AF%8C%E5%B2%A1%E7%94%BA&destination=%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82%E9%A6%AC%E4%BA%8B%E5%85%AC%E8%8B%91%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82&travelmode=driving",
+    "https://www.google.com/maps/search/?api=1&query=%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9%E5%B0%8F%E9%AB%98",
+    "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82%E5%B0%8F%E9%AB%98%E5%8C%BA%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%20%E5%96%B6%E6%A5%AD%E4%B8%AD",
+    "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82%E5%B0%8F%E9%AB%98%E5%8C%BA%20%E5%9B%BD%E9%81%936%E5%8F%B7%20%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E5%96%B6%E6%A5%AD%E4%B8%AD",
+    "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%9B%B8%E9%A6%ACIC%20%E5%91%A8%E8%BE%BA%20%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B",
+    "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E3%83%8E%E7%94%BA%E9%A7%85%20%E5%91%A8%E8%BE%BA%20%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E5%96%B6%E6%A5%AD%E4%B8%AD",
+    "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E9%AB%98%E9%A7%85%20%E5%91%A8%E8%BE%BA%20%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%2024%E6%99%82%E9%96%93",
+    "https://www.google.com/maps/search/?api=1&query=%E6%A5%A2%E8%91%89%E7%94%BA%20%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%2024%E6%99%82%E9%96%93",
+    "https://www.google.com/maps/search/?api=1&query=%E6%B5%AA%E6%B1%9F%E7%94%BA%20%E5%9B%BD%E9%81%936%E5%8F%B7%20%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%2024%E6%99%82%E9%96%93",
+    "https://www.tomioka-town.jp/soshiki/shogaigakushu/9715.html",
+    "https://www.tomioka-town.jp/uploaded/attachment/7914.pdf",
+    "https://www.town.naraha.lg.jp/Files/2026/2604%E3%83%84%E3%83%BC%E3%83%AB%E3%83%89%E3%81%B5%E3%81%8F%E3%81%97%E3%81%BE%E3%83%9E%E3%83%83%E3%83%9708-%E6%A5%A2%E8%91%89%E7%94%BA_page-0001%2B%281%29.pdf",
+    "https://www.town.naraha.lg.jp/cat426/009854.html"
+  ],
+  "relative_references": []
+}
